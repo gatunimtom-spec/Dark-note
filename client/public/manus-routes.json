@@ -1,0 +1,7 @@
+{
+  "routes": [
+    { "path": "/", "title": "Escrever um texto" },
+    { "path": "/n/:slug", "title": "Texto compartilhado" },
+    { "path": "/admin", "title": "Painel administrativo" }
+  ]
+}
